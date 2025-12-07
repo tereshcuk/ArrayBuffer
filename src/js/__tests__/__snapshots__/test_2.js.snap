@@ -1,0 +1,7 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`ArrayBufferConverter Загрузка и чтение буфера 1`] = `"{"data":{"user":{"id":1,"name":"Hitman","level":10"}}"`;
+
+exports[`ArrayBufferConverter Переопределение буфера 1`] = `"{"data":{"user":{"id":1,"name":"Hitman","level":10"}}"`;
+
+exports[`ArrayBufferConverter Переопределение буфера 2`] = `"{"data":{"user":{"id":1,"name":"Hitman","level":10"}}"`;
